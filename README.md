@@ -4,7 +4,8 @@
 
 ## Link da Simulação
 
-[Simulação Projeto SCADA - Grupo 4](https://felipeconradovidal.github.io/SCADA-Core_Automatica_GRUPO4/)
+- **Simulador final (Etapa 04 · Relações):** [felipeconradovidal.github.io/SCADA-Core_Automatica_GRUPO4](https://felipeconradovidal.github.io/SCADA-Core_Automatica_GRUPO4/etapa-04-relacoes/)
+- Simulador da Etapa 01 (Lógica): [/simulador/](https://felipeconradovidal.github.io/SCADA-Core_Automatica_GRUPO4/simulador/)
 
 ---
 
